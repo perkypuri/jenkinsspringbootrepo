@@ -52,7 +52,7 @@
 	</dependencies>
 
 	<build>
-	<finalName>Springbootdemoproject</finalName>
+	<finalName>myspringboot</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
